@@ -8,7 +8,7 @@ function cardMarkup(e){
 }
 function scheduleMarkup(e){
  const title = e.id==="cognitia-prelims"?"Cognitia — Prelims":e.id==="cognitia-finale"?"Cognitia — Finale":e.id==="reel-making"?"Reel Making — Submission Deadline":e.name;
- const date = e.id==="reel-making"?"04 DEC":e.date.replace(" 2026","").replace(" DEADLINE","");
+ const date = e.id==="reel-making"?"10 DEC":e.date.replace(" 2026","").replace(" DEADLINE","");
  return `<a class="schedule-item" href="${e.id}.html"><span class="schedule-date">${date}</span><span class="schedule-title">${title}</span><span class="schedule-type">${e.category}</span></a>`;
 }
 async function loadHome(){
