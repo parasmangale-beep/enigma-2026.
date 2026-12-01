@@ -14,7 +14,7 @@ function scheduleMarkup(e){
 async function loadHome(){
  const r=await fetch("events.json");const events=await r.json();
  document.querySelector("#event-grid").innerHTML=events.map(cardMarkup).join("");
- const order = ["reel-making","jam","cognitia-prelims","impersona","debate","essay","poetry","cognitia-finale","case-presentation","paper-presentation"];
+ const order = ["jam","cognitia-prelims","impersona","debate","essay","poetry","reel-making","cognitia-finale","case-presentation","paper-presentation"];
  document.querySelector("#schedule-list").innerHTML=events.slice().sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id)).map(scheduleMarkup).join("");
 }
 if(document.body.dataset.page==="home") loadHome();
