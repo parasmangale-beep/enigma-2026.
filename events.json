@@ -1,0 +1,274 @@
+[
+  {
+    "id": "jam",
+    "name": "JUST A MINUTE",
+    "short": "JAM",
+    "date": "07 DEC 2026",
+    "category": "SPEAKING",
+    "tagline": "Sixty seconds, zero hesitation, and one mic standing between brilliance and a buzzer.",
+    "symbol": "01",
+    "accent": "violet",
+    "about": "A fast-paced individual speaking challenge where spontaneity meets clarity. Pick a topic from the chits and make every second count.",
+    "format": [
+      "Individual participation only.",
+      "Topics will be revealed on the day of the event.",
+      "Participants speak on the topic corresponding to the chit they select.",
+      "The moderator may interrupt in case of valid rule violations."
+    ],
+    "guidelines": [
+      "Group entries will not be entertained.",
+      "Use clear, appropriate and respectful language.",
+      "Vulgar or offensive words, statements or gestures may lead to immediate disqualification.",
+      "The moderator’s decision will be final and binding."
+    ],
+    "extra": "Be ready to think on your feet: the topic is revealed only on the event day.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSc5NeB4v98ZWjB3xezd4hkZ4IYTKKX70f6nWHCYJEtbm5ja5g/viewform?usp=publish-editor"
+  },
+  {
+    "id": "cognitia-prelims",
+    "name": "COGNITIA",
+    "short": "QUIZ PRELIMS",
+    "date": "07 DEC 2026",
+    "category": "QUIZ • PRELIMINARY ROUND",
+    "tagline": "Where intelligence meets intuition, may the sharpest synapses win.",
+    "symbol": "02",
+    "accent": "gold",
+    "about": "A quiz competition that brings together general knowledge and medical knowledge. The preliminary round is conducted batch-wise through a written examination.",
+    "format": [
+      "The preliminary round will be a batch-specific written examination, expected to use an MCQ format.",
+      "The quiz will cover both general and medical knowledge.",
+      "The top six participants from each batch will qualify for the final stage.",
+      "Registration is required for the preliminary round only."
+    ],
+    "guidelines": [
+      "Finalists will be selected from the preliminary results.",
+      "Six mixed-year teams will be formed through a chit-based selection process.",
+      "Each team will have one participant from First Year, one from Second Year and one from Third Year.",
+      "Qualified participants will proceed to the finale; no separate finale registration is required."
+    ],
+    "extra": "The final round is scheduled for 12 December 2026.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSc0My4E0zeRMt4q3f6EmntA_mG3r07TwaBUTe4s6SkWN2GQJA/viewform?usp=publish-editor"
+  },
+  {
+    "id": "impersona",
+    "name": "IMPERSONA",
+    "short": "IMPERSONATION",
+    "date": "08 DEC 2026",
+    "category": "PERFORMANCE",
+    "tagline": "Borrow a face, embody a legend, and leave the audience questioning who’s who.",
+    "symbol": "03",
+    "accent": "violet",
+    "about": "Step into the shoes of a personality or character and bring them to life through speech, expression and spontaneous responses.",
+    "format": [
+      "Round 1 — Speech: deliver a 5–10 minute speech while portraying your chosen personality or character.",
+      "Reflect the character’s thoughts, opinions, speaking style and perspective.",
+      "Round 2 — Rapid Fire: respond spontaneously to faculty questions based on your speech while staying in character."
+    ],
+    "guidelines": [
+      "Register through the Google Form and provide your name and chosen personality or character.",
+      "Character selection is subject to approval and availability to avoid repetition.",
+      "Only registered participants are eligible.",
+      "Remain in character throughout both rounds.",
+      "Vulgarity, offensive language, personal attacks and disrespectful remarks are not permitted.",
+      "Maintain respect and decorum. Humour, creativity and spontaneity are encouraged."
+    ],
+    "extra": "Choose your character thoughtfully. Approval and availability will be considered.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSc7NMg_WLER0UeFYgnCm0zPbOo8vvsr4cHPdMKca28OE2fchg/viewform?usp=publish-editor"
+  },
+  {
+    "id": "debate",
+    "name": "HOUSE OF OPINIONS",
+    "short": "DEBATE",
+    "date": "09 DEC 2026",
+    "category": "TEAM EVENT",
+    "tagline": "A war of words. A clash of minds. A victory of intellect.",
+    "symbol": "04",
+    "accent": "gold",
+    "about": "A newsroom-style debate where two teams go head-to-head, challenging arguments, defending positions and thinking on their feet.",
+    "format": [
+      "Two teams of three members will participate.",
+      "Team A speaks FOR the motion; Team B speaks AGAINST it.",
+      "The debate topic and side allocation will be decided through a lucky draw.",
+      "Round 1 — Opening Arguments: 3 minutes total, 1 minute 30 seconds per team.",
+      "Team Huddle — 30-second preparation break.",
+      "Round 2 — Challenge Round: alternating question-and-response turns, up to 50 seconds per team plus a 10-second buzzer warning.",
+      "Round 3 — Rebuttal Battle: 2 minutes total, 1 minute per team.",
+      "Round 4 — Judges’ Round: judges may question either or both teams."
+    ],
+    "guidelines": [
+      "Every team member must participate.",
+      "Arguments must be logical, factual and relevant to the motion.",
+      "No interruptions or personal remarks.",
+      "Challenge ideas, not individuals.",
+      "Rebuttals should address the opposing team’s actual arguments.",
+      "Avoid reading lengthy prepared speeches.",
+      "Maintain decorum and respect opposing viewpoints.",
+      "The moderator’s decisions on time, turn-taking and discipline are final."
+    ],
+    "extra": "THINK CLEARLY. QUESTION BOLDLY. DEBATE RESPECTFULLY.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSeirjggQXMmAebbOJDcGfcCUclPRFNOnNCUQjCmlh4sGXbi-Q/viewform?usp=publish-editor"
+  },
+  {
+    "id": "essay",
+    "name": "ESSAY WRITING",
+    "short": "ESSAY",
+    "date": "10 DEC 2026",
+    "category": "WRITING",
+    "tagline": "Let your thoughts take flight, let your words strike deep, and your perspective leave a mark.",
+    "symbol": "05",
+    "accent": "violet",
+    "about": "An individual writing competition that gives participants the space to explore an idea, develop a perspective and express it with clarity.",
+    "format": [
+      "Individual participation.",
+      "Essays must be written in English only.",
+      "Time limit: 1 hour.",
+      "The topic and word count will be announced on the day of the competition."
+    ],
+    "guidelines": [
+      "Late participants will not be given extra time.",
+      "Mobile phones are not allowed during the event.",
+      "Writing paper will be provided by the volunteers.",
+      "Venue and timing will be communicated to participants on the day."
+    ],
+    "extra": "Come prepared to write. The topic and word count will be revealed at the venue.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSdEDaHgKN6Ql2SEtWNUmv0FtUOkg0_eSFIqRqoFOSngmxOGhA/viewform?usp=publish-editor"
+  },
+  {
+    "id": "poetry",
+    "name": "POETRY",
+    "short": "POETRY",
+    "date": "10 DEC 2026",
+    "category": "LITERARY ARTS",
+    "tagline": "For the feelings too profound for silence and the words too powerful to remain unwritten.",
+    "symbol": "06",
+    "accent": "gold",
+    "about": "A creative writing competition for voices that find meaning in imagery, rhythm and emotion. Let a prompt become a poem that stays with its reader.",
+    "format": [
+      "Individual participation.",
+      "Poems may be written in English, Hindi or Odia.",
+      "Time limit: 30 minutes.",
+      "The theme, setting or prompt will be revealed on the day of the competition."
+    ],
+    "guidelines": [
+      "Late participants will not be given extra time.",
+      "Mobile phones are not allowed during the event.",
+      "Writing paper will be provided by the volunteers.",
+      "Venue and timing will be communicated to participants on the day.",
+      "The top ten poems will be shortlisted; first and second places will be selected for prize distribution."
+    ],
+    "extra": "Three languages. One prompt. Your words.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSdMbM9Aha8WY5Wn0cOL5wx_jg-AHopQX8Ad3ePxVmAmzxvQUg/viewform?usp=publish-editor"
+  },
+  {
+    "id": "cognitia-finale",
+    "name": "COGNITIA",
+    "short": "QUIZ FINALE",
+    "date": "12 DEC 2026",
+    "category": "QUIZ • FINAL ROUND",
+    "tagline": "Where intelligence meets intuition, may the sharpest synapses win.",
+    "symbol": "07",
+    "accent": "gold",
+    "about": "The final stage of Cognitia brings together the qualifiers from all three batches in mixed-year teams for the ultimate quiz showdown.",
+    "format": [
+      "Six teams will be formed through a chit-based selection process.",
+      "Each team will consist of three participants: one from First Year, one from Second Year and one from Third Year.",
+      "The finale will follow the preliminary round held on 7 December."
+    ],
+    "guidelines": [
+      "Only participants who qualify through the written preliminary round will proceed to the finale.",
+      "No separate registration is required for the final round.",
+      "Finalists will be informed about further instructions by the organisers."
+    ],
+    "extra": "This event is qualification-based. Registration takes place through the preliminary round only.",
+    "form": null
+  },
+  {
+    "id": "case-presentation",
+    "name": "CASE PRESENTATION",
+    "short": "CLINICAL CASE",
+    "date": "14 DEC 2026",
+    "category": "CLINICAL ACADEMICS",
+    "tagline": "Every patient tells a story; every symptom is a clue leading to the diagnosis.",
+    "symbol": "08",
+    "accent": "violet",
+    "about": "An academic activity designed to strengthen clinical learning, history-taking skills and diagnostic reasoning. Participants select an educationally valuable case with guidance from a faculty mentor and present a systematic clinical approach.",
+    "format": [
+      "Choose a faculty mentor and, with their guidance, select a genuine clinical case during a hospital visit.",
+      "Take a systematic history under appropriate clinical supervision and record relevant examination findings accurately.",
+      "Discuss at least three relevant differential diagnoses wherever clinically appropriate.",
+      "Explain relevant investigations and their diagnostic significance.",
+      "Present the final or most likely diagnosis, management principles and key learning points.",
+      "Total presentation time: 5 minutes — 3 minutes for presentation and 2 minutes for Q&A."
+    ],
+    "guidelines": [
+      "Patient interaction and history-taking must be respectful and appropriately supervised.",
+      "Obtain patient consent and institutional permission wherever required.",
+      "Never disclose patient identity or confidential information.",
+      "Use actual clinical information only; fabricated history, findings or results are prohibited.",
+      "Clearly distinguish expected investigation findings from actual results.",
+      "Only the registered presenting student may present and answer questions.",
+      "Report to the venue at least 20 minutes before the scheduled presentation.",
+      "Acknowledge references and borrowed images.",
+      "Maintain academic and professional decorum.",
+      "Serious breaches of patient confidentiality or academic integrity may result in disqualification."
+    ],
+    "extra": "Patient confidentiality and clinical supervision are essential throughout this activity.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLScH_8AFYM6biOiAIEcOVcTD85IJ5oP2PCq6uuX0HUtAMCghnw/viewform?usp=publish-editor"
+  },
+  {
+    "id": "paper-presentation",
+    "name": "PAPER PRESENTATION",
+    "short": "RESEARCH",
+    "date": "15 DEC 2026",
+    "category": "RESEARCH & SCIENCE",
+    "tagline": "Ideas that challenge convention, research that pushes boundaries, and discoveries that demand to be heard.",
+    "symbol": "09",
+    "accent": "gold",
+    "about": "A student-initiated academic paper presentation programme encouraging research interest, scientific thinking and academic interaction. Participants explore a medical topic and present research-based work with guidance from a faculty mentor.",
+    "format": [
+      "Choose a faculty mentor who can guide topic selection, literature review, methodology, scientific content and presentation preparation.",
+      "Mention both the student’s name and faculty mentor’s name in the presentation.",
+      "Each participant gets 5 minutes: 4 minutes for presentation and 1 minute for Q&A.",
+      "Prepare a widescreen 16:9 PowerPoint with a maximum of 6–8 slides, including title and conclusion slides.",
+      "Use concise slides; follow the 6×6 guideline (up to 6 bullet points per slide and around 6–8 words per bullet).",
+      "Organise content logically: title/authors, background, aims, methodology or case details, results/findings, discussion and conclusion."
+    ],
+    "guidelines": [
+      "No last-minute changes to the topic or major content without prior permission.",
+      "Report to the venue at least 20 minutes before the scheduled presentation.",
+      "Avoid reading directly from mobile phones, cue cards or slides.",
+      "Maintain professional decorum and scientific accuracy.",
+      "Support information with reliable references; acknowledge all references, images and borrowed material.",
+      "Plagiarism, fabricated data and falsification of results are strictly prohibited.",
+      "Maintain patient confidentiality and obtain applicable consent and institutional permissions for clinical material.",
+      "Use readable typography, uncluttered slides and high-resolution, properly labelled visuals."
+    ],
+    "extra": "For review articles, explain the literature-search approach. For research proposals, do not present expected outcomes as completed results.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSfWd9-QdsxrZG_AgPbdfPHwCfCvqwx0bjq9_ZTtEJiy3OHrwA/viewform?usp=publish-editor"
+  },
+  {
+    "id": "reel-making",
+    "name": "REEL MAKING",
+    "short": "ONLINE REEL",
+    "date": "04 DEC 2026 DEADLINE",
+    "category": "ONLINE EVENT",
+    "tagline": "Your creativity. Your perspective. Your reel.",
+    "symbol": "10",
+    "accent": "violet",
+    "about": "An online creative competition. Bring your perspective to life through a short Instagram reel and let your creativity do the talking.",
+    "format": [
+      "The competition will be conducted online.",
+      "Participation is in teams of up to 3 members.",
+      "Create and post an Instagram reel of no more than 2 minutes.",
+      "Tag the official ENIGMA page: @enigmaims2.2k26.",
+      "Ensure that the reel is accessible for viewing."
+    ],
+    "guidelines": [
+      "Last date for submission: 4 December 2026.",
+      "Register through the Google Form.",
+      "Make sure the official ENIGMA page is tagged and the reel can be viewed by the organisers."
+    ],
+    "extra": "Submission deadline: 4 December 2026. Online mode only.",
+    "form": "https://docs.google.com/forms/d/e/1FAIpQLSeRuWGjKprIMQ41gBSYzXRq7cRIZh6zkFnbnFC46wFGYzfmSw/viewform?usp=publish-editor"
+  }
+]
